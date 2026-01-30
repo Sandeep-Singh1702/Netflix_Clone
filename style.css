@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 *{
     padding: 0;
     margin: 0;
@@ -78,23 +80,31 @@ nav button{
     z-index: 20;
 }
 .btn{
-    padding: 3px 8 px;
+    margin-left: 10px;
+    font-size: large;
+    padding: 5px 10 px;
     font-weight: 400;
     color: white;
     background-color: rgba(248,243,243, 0.021);
     border-radius: 4px;
     border:px solid white;
     cursor: pointer;
-
+    font-family:Roboto;
 }
+
+.btn:hover{
+    font-weight: 600;
+}
+
 .btn-red-sm{
     background-color: red;
     color:white;
     padding: 3px 8px;
+    border: 2px solid red;
 }
 .btn-english{
     padding: 3px 8px;
-
+    border: 0px solid ;
 }
 .btn-red{
     background-color: red;
@@ -173,6 +183,35 @@ section.first > div{
     margin: 14px auto;
     cursor: pointer;
 }
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    color: white;
+    background-color: rgb(44, 41, 41);
+    width: 60vw;
+    margin: 0 auto 15px auto;
+    padding: 0 12px;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    font-family: sans-serif;
+}
+
+.faqbox.active + .faq-answer {
+    max-height: 200px;       /* enough space for paragraph */
+    padding: 12px;
+}
+
+.faqbox .icon {
+    transition: transform 0.4s ease;
+}
+
+.faqbox.active .icon {
+    transform: rotate(45deg);   /* + becomes X */
+}
+.icon {
+    transition: 0.3s ease;
+}
+
 footer{
     color: white;
     max-width: 60vw;
